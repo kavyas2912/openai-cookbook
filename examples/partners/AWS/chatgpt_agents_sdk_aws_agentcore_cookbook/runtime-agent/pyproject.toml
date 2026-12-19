@@ -27,6 +27,19 @@ dev = [
 
 [tool.uv]
 package = false
+override-dependencies = [
+    # socket-patch hosted: pins a patched transitive dependency; rollback removes it
+    "anyio==4.14.0",
+    # socket-patch hosted: pins a patched transitive dependency; rollback removes it
+    "certifi==2026.5.20",
+    # socket-patch hosted: pins a patched transitive dependency; rollback removes it
+    "pyjwt==2.13.0",
+]
+
+[tool.uv.sources]
+anyio = { url = "https://patch.socket.dev/patch/pypi/anyio/4.14.0/c3c55c66-b32f-454b-839e-b524d7448dbd/79615dc5-5754-40eb-a792-051e319cc246/anyio-4.14.0-py3-none-any.whl" }
+certifi = { url = "https://patch.socket.dev/patch/pypi/certifi/2026.5.20/c749ac1a-1374-4350-9820-0b32d61a58bb/8e2d6836-f1d1-4f65-ab74-91896742d8a8/certifi-2026.5.20-py3-none-any.whl" }
+pyjwt = { url = "https://patch.socket.dev/patch/pypi/pyjwt/2.13.0/e5aca1f1-544c-43e9-afc3-37338823848d/93c327e0-bc9e-4f60-bfbf-637c40fcd26a/pyjwt-2.13.0-py3-none-any.whl" }
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

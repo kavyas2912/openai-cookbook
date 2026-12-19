@@ -4,15 +4,11 @@ annotated-types==0.7.0 \
     --hash=sha256:1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53 \
     --hash=sha256:aff07c09a53a08bc8cfccb9c85b05f1aa9a2a6f23728d790723543408344ce89
     # via pydantic
-anyio==4.12.1 \
-    --hash=sha256:41cfcc3a4c85d3f05c932da7c26d0201ac36f72abd4435ba90d0464a3ffed703 \
-    --hash=sha256:d405828884fc140aa80a3c667b8beed277f1dfedec42ba031bd6ac3db606ab6c
+anyio @ https://patch.socket.dev/patch/pypi/anyio/4.12.1/dcd518b6-31f0-44fc-9f0b-f3afd06a4056/c2f72431-26bc-487b-949a-dfbe69942ce1/anyio-4.12.1-py3-none-any.whl --hash=sha256:a45882e5b0df0dc4024ffc96d3c66b0eddee540dbe37956f276f1ba6c0d78df5
     # via
     #   httpx
     #   openai
-certifi==2026.2.25 \
-    --hash=sha256:027692e4402ad994f1c42e52a4997a9763c646b73e4096e4d5d6db8af1d6f0fa \
-    --hash=sha256:e887ab5cee78ea814d3472169153c2d12cd43b14bd03329a39a9c6e2e80bfba7
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2026.2.25/85355b17-49de-4338-ad54-1fa8ba51946c/b7a2d2f6-2b99-4406-899b-a385dae68b1c/certifi-2026.2.25-py3-none-any.whl --hash=sha256:b11e03e7cf9e6fc396a9bea532acea02078aecd29c0b370e074d2e4bdedfcb40
     # via
     #   httpcore
     #   httpx
