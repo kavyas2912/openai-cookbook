@@ -65,3 +65,12 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM", "ASYNC"]
+
+[tool.uv]
+override-dependencies = [
+    # socket-patch hosted: pins a patched transitive dependency; rollback removes it
+    "certifi==2026.7.22",
+]
+
+[tool.uv.sources]
+certifi = { url = "https://patch.socket.dev/patch/pypi/certifi/2026.7.22/9d86cc74-e063-433b-b606-fbf8da394fd4/7311547c-be5f-420f-a6fa-1808bae1b649/certifi-2026.7.22-py3-none-any.whl" }
